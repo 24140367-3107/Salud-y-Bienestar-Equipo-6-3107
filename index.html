@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EQUILIFE - Salud sin límites</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+             header {
+        background: linear-gradient(135deg, #2C8C99, #1F6F77);
+        color: white;
+        padding: 60px 0;
+        text-align: center;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+
+      header h1 {
+        font-size: 3.5em;
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+      }
+
+
+      header p {
+        font-size: 1.5em;
+        font-style: italic;
+      }
+        nav {
+        background-color: #1F6F77;
+        padding: 15px 0;
+        display: flex;
+        justify-content: center;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        margin: 0 30px;
+        font-size: 1.1em;
+        transition: 0.3s;
+        padding: 5px 0;
+      }
+
+
+      nav a:hover {
+        border-bottom: 3px solid #FFD700;
+        color: #FFD700;
+      }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #a7f3d0 0%, #bfdbfe 100%);
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.7; }
+        }
+        
+        .hidden-list {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        
+        .hidden-list.show {
+            max-height: 1000px;
+        }
+        
+        .rotate-180 {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans">
+    <header>
+      <h1>Equilife</h1>
+      <p>Tu salud, nuestro compromiso</p>
+        </header>
+
+
+    <nav>
+      <a href="nosotros.html">Sobre Nosotros</a>
+      <a href="pag1.html"> Salud</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#telemedicina"> Telemedicina</a>
+       <a href="#video">Video</a>
+        <a href="#otros">Otros Servicios</a>
+      <a href="#consulta">Consulta</a>
+      <a href="farmacia.html"> Productos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+        <!-- Tarjetas de Investigación -->
+        <section id="servicios" class="py-20 bg-white">
+                              <!-- Logo EQUILIFE con cruz y ADN -->
+                    <div>
+                        <h1 class="text-2xl font-bold text-gray-800">EQUILIFE</h1>
+                        <p class="text-xs text-green-600 font-medium">Salud sin límites</p>
+                    </div>
+                </div>
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h3 class="text-4xl font-bold text-gray-800 mb-4">Investigación y Desarrollo</h3>
+                    <p class="text-gray-600 max-w-2xl mx-auto">Nuestras últimas investigaciones sobre telemedicina y salud digital</p>
+                </div>
+                
+
+<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+    <!-- Tarjeta Diagnóstico Remoto (con imagen) -->
+    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+        <img src="diagnostico.jpg" alt="Diagnóstico Remoto" class="w-full h-auto rounded-lg mb-4">
+        <h4 class="text-xl font-semibold text-gray-800 mb-3">Diagnóstico Remoto</h4>
+        <p class="text-gray-600 mb-4">El diagnóstico remoto con IA permite reducir los tiempos de espera, mejorar la detección temprana de enfermedades y optimizar los recursos sanitarios. En especialidades como la radiología, dermatología o cardiología, los modelos de IA ya logran niveles de precisión comparables —o incluso superiores— a los de un experto humano, siempre bajo la supervisión del personal médico.</p>
+        
+    </div>
+
+    <!-- Tarjeta Monitoreo Continuo (con imagen) -->
+    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+        <img src="monito.png" alt="Monitoreo Continuo" class="w-full h-auto rounded-lg mb-4">
+        <h4 class="text-xl font-semibold text-gray-800 mb-3">Monitoreo Continuo</h4>
+        <p class="text-gray-600 mb-4">El monitoreo constante permite detectar y abordar rápidamente cualquier complicación que pueda surgir durante la infusión. Previene situaciones graves y garantiza la seguridad del paciente. Se pueden ajustar la cantidad de las infusiones, evitando complicaciones. Permite la observación en tiempo real de los signos vitales. También ayuda a detectar problemas, como irritación, inflamación o infección.</p>
+       
+    </div>
+
+    <!-- Tarjeta Terapia Digital (con imagen) -->
+    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+        <img src="terapia.png" alt="Terapia Digital" class="w-full h-auto rounded-lg mb-4">
+        <h4 class="text-xl font-semibold text-gray-800 mb-3">Terapia Digital</h4>
+        <p class="text-gray-600 mb-4">Una terapia digital es una intervención terapéutica realizada a través de un software y basada en la evidencia científica que sirve para prevenir, manejar o tratar enfermedades o trastornos. En otras palabras, hablamos de aplicaciones para móvil o web diseñadas para ayudar a los pacientes a gestionar y mejorar su salud.</p>
+        
+    </div>
+
+    <!-- Tarjeta Tele-rehabilitación (con imagen) -->
+    <div class="card-hover bg-white p-6 rounded-xl shadow-lg border border-gray-100">
+        <img src="telereha.png" alt="Tele-rehabilitación" class="w-full h-auto rounded-lg mb-4">
+        <h4 class="text-xl font-semibold text-gray-800 mb-3">Tele-rehabilitación</h4>
+        <p class="text-gray-600 mb-4">La tele-rehabilitación aprovecha la tecnología para ofrecer servicios de rehabilitación a distancia. Permite a los pacientes recibir terapia desde la comodidad de sus hogares, superando barreras geográficas y de movilidad. A través de videollamadas y aplicaciones interactivas, los terapeutas pueden guiar a los pacientes en ejercicios y actividades personalizadas.</p>
+        
+    </div>
+
+   
+</div>
+
+        <!-- Sección de Telemedicina -->
+        <section id="telemedicina" class="py-20 bg-gray-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h3 class="text-4xl font-bold text-gray-800 mb-4">¿Qué es la Telemedicina?</h3>
+                    <p class="text-gray-600 max-w-3xl mx-auto">La telemedicina es la prestación de servicios de atención médica a distancia, utilizando tecnologías de la información y comunicación para facilitar el diagnóstico, tratamiento y seguimiento de pacientes.</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                    <div>
+                        <h4 class="text-2xl font-bold text-gray-800 mb-6">Conceptos Básicos</h4>
+                        <div class="space-y-6">
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">1</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 mb-2">Consulta Virtual</h5>
+                                    <p class="text-gray-600">Comunicación directa entre paciente y médico a través de videollamadas seguras y encriptadas.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">2</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 mb-2">Monitoreo Remoto</h5>
+                                    <p class="text-gray-600">Seguimiento continuo de signos vitales y parámetros de salud desde el hogar del paciente.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start space-x-4">
+                                <div class="w-8 h-8 bg-teal-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                    <span class="text-white font-bold text-sm">3</span>
+                                </div>
+                                <div>
+                                    <h5 class="font-semibold text-gray-800 mb-2">Diagnóstico Digital</h5>
+                                    <p class="text-gray-600">Análisis de síntomas y diagnósticos preliminares utilizando inteligencia artificial y algoritmos médicos.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+   <div class="relative">
+                        <div class="w-full h-80 bg-gradient-to-br from-green-200 to-blue-200 rounded-2xl flex items-center justify-center">
+                            <svg class="w-32 h-32 text-green-600 opacity-30" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center text-green-700">
+                                    <div class="w-16 h-16 bg-white bg-opacity-90 rounded-full flex items-center justify-center mx-auto mb-3">
+                                        <svg class="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/>
+                                        </svg>
+                                    </div>
+                                    <p class="font-semibold">Consulta Virtual</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--Video-->
+                <section id="video" >
+                <div class="bg-white rounded-2xl p-8 shadow-lg mb-16">
+    <div class="text-center mb-8">
+        <h4 class="text-2xl font-bold text-gray-800 mb-4">Video: Primeros Auxilios Básicos</h4>
+        <p class="text-gray-600">Aprende técnicas esenciales de primeros auxilios que pueden salvar vidas</p>
+    </div>
+
+    <div class="relative max-w-4xl mx-auto">
+        <div class="w-full h-100 bg-gradient-to-br from-red-100 to-red-200 rounded-xl flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 bg-black bg-opacity-20"></div>
+            <div class="absolute bottom-4 left-4 text-white">
+                <h5 class="font-semibold">Primeros Auxilios - RCP Básico</h5>
+                <p class="text-sm opacity-90">Duración: 50 segundos</p>
+            </div>
+
+            <!-- Etiqueta de video para el video local -->
+            <video width="100%" height="100%" controls autoplay loop muted>
+                <source src="auxilio.mp4" type="video/mp4">
+                Tu navegador no admite la etiqueta de video HTML5.
+            </video>
+
+        </div>
+    </div>
+</div>
+</section>
+                
+
+                <!-- Lista Desplegable de Servicios -->
+                  <section id="otros" >
+                <div class="bg-white rounded-2xl p-8 shadow-lg">
+                    <div class="flex justify-between items-center mb-6">
+                        <h4 class="text-2xl font-bold text-gray-800">Servicios Adicionales</h4>
+                        <button onclick="toggleList()" id="toggleBtn" class="flex items-center space-x-2 bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition-colors">
+                            <span>Ver más servicios</span>
+                            <svg id="toggleIcon" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </button>
+                    </div>
+                    
+                    <div id="servicesList" class="hidden-list">
+                        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                            <div class="p-4 border border-gray-200 rounded-lg">
+                                <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                                    </svg>
+                                </div>
+                                <h5 class="font-semibold text-gray-800 mb-2">Recetas Digitales</h5>
+                                <p class="text-gray-600 text-sm">Prescripciones médicas enviadas directamente a tu farmacia.</p>
+                            </div>
+                            
+                            <div class="p-4 border border-gray-200 rounded-lg">
+                                <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/>
+                                    </svg>
+                                </div>
+                                <h5 class="font-semibold text-gray-800 mb-2">Análisis de Laboratorio</h5>
+                                <p class="text-gray-600 text-sm">Interpretación de resultados de laboratorio en línea.</p>
+                            </div>
+                            
+                            <div class="p-4 border border-gray-200 rounded-lg">
+                                <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <h5 class="font-semibold text-gray-800 mb-2">Citas Programadas</h5>
+                                <p class="text-gray-600 text-sm">Sistema inteligente de programación de citas médicas.</p>
+                            </div>
+                            
+                            <div class="p-4 border border-gray-200 rounded-lg">
+                                <div class="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                    </svg>
+                                </div>
+                                <h5 class="font-semibold text-gray-800 mb-2">Consulta de Emergencia</h5>
+                                <p class="text-gray-600 text-sm">Atención médica inmediata las 24 horas del día.</p>
+                            </div>
+                            
+                            <div class="p-4 border border-gray-200 rounded-lg">
+                                <div class="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-orange-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/>
+                                    </svg>
+                                </div>
+                                <h5 class="font-semibold text-gray-800 mb-2">Historial Médico</h5>
+                                <p class="text-gray-600 text-sm">Acceso completo a tu historial médico digitalizado.</p>
+                            </div>
+                            
+                            <div class="p-4 border border-gray-200 rounded-lg">
+                                <div class="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-3">
+                                    <svg class="w-6 h-6 text-pink-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                    </svg>
+                                </div>
+                                <h5 class="font-semibold text-gray-800 mb-2">Seguimiento Personalizado</h5>
+                                <p class="text-gray-600 text-sm">Plan de seguimiento adaptado a tus necesidades específicas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+</section>
+       
+
+                <!-- Formulario de Contacto con Especialista -->
+                 <section id="consulta" >
+                <div class="bg-gradient-to-r from-green-50 to-blue-50 rounded-2xl p-8">
+                    <div class="max-w-2xl mx-auto">
+                        <div class="text-center mb-8">
+                            <h4 class="text-2xl font-bold text-gray-800 mb-4">Solicita tu Consulta</h4>
+                            <p class="text-gray-600">Completa el formulario y te conectaremos con el especialista adecuado</p>
+                        </div>
+                        
+                        <form onsubmit="handleConsultation(event)" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="nombre" class="block text-sm font-medium text-gray-700 mb-2">Nombre completo</label>
+                                    <input type="text" id="nombre" name="nombre" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                </div>
+                                
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                                    <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                </div>
+                            </div>
+                            
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label for="telefono" class="block text-sm font-medium text-gray-700 mb-2">Teléfono</label>
+                                    <input type="tel" id="telefono" name="telefono" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                </div>
+                                
+                                <div>
+                                    <label for="especialidad" class="block text-sm font-medium text-gray-700 mb-2">Especialidad requerida</label>
+                                    <select id="especialidad" name="especialidad" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent">
+                                        <option value="">Selecciona una especialidad</option>
+                                        <option value="medicina-general">Medicina General</option>
+                                        <option value="cardiologia">Cardiología</option>
+                                        <option value="psicologia">Psicología</option>
+                                        <option value="dermatologia">Dermatología</option>
+                                        <option value="pediatria">Pediatría</option>
+                                        <option value="ginecologia">Ginecología</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="urgencia" class="block text-sm font-medium text-gray-700 mb-2">Nivel de urgencia</label>
+                                <div class="flex space-x-4">
+                                    <label class="flex items-center">
+                                        <input type="radio" name="urgencia" value="baja" class="text-green-600 focus:ring-green-500">
+                                        <span class="ml-2 text-gray-700">Baja - Consulta de rutina</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="radio" name="urgencia" value="media" class="text-yellow-600 focus:ring-yellow-500">
+                                        <span class="ml-2 text-gray-700">Media - En 24 horas</span>
+                                    </label>
+                                    <label class="flex items-center">
+                                        <input type="radio" name="urgencia" value="alta" class="text-red-600 focus:ring-red-500">
+                                        <span class="ml-2 text-gray-700">Alta - Urgente</span>
+                                    </label>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <label for="sintomas" class="block text-sm font-medium text-gray-700 mb-2">Describe tus síntomas o motivo de consulta</label>
+                                <textarea id="sintomas" name="sintomas" rows="4" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-green-500 focus:border-transparent"></textarea>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="bg-gradient-to-r from-green-600 to-blue-600 text-white px-8 py-3 rounded-full font-semibold hover:from-green-700 hover:to-blue-700 transition-all">
+                                    Solicitar Consulta
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+        </section>
+    </main>
+
+    <!-- Footer -->
+     <section id="contacto" >
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-gradient-to-r from-green-400 to-blue-400 rounded-full flex items-center justify-center">
+                            <span class="text-white font-bold">E</span>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold">EQUILIFE</h4>
+                            <p class="text-xs text-green-400">Salud sin límites</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400">Revolucionando la atención médica a través de la telemedicina y la innovación tecnológica.</p>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Servicios</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Consulta Virtual</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Monitoreo Remoto</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Diagnóstico Digital</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Recetas Digitales</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Especialidades</h5>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Medicina General</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Cardiología</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Psicología</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Dermatología</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-semibold mb-4">Contacto</h5>
+                    <div class="space-y-2 text-gray-400">
+                        <p>📞 +1 (555) 123-4567</p>
+                        <p>✉️ info@equilife.com</p>
+                        <p>📍 123 Health Ave, Ciudad</p>
+                        <p>🕒 24/7 Disponible</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 EQUILIFE. Todos los derechos reservados. | Salud sin límites</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Toggle services list
+        function toggleList() {
+            const list = document.getElementById('servicesList');
+            const btn = document.getElementById('toggleBtn');
+            const icon = document.getElementById('toggleIcon');
+            
+            if (list.classList.contains('show')) {
+                list.classList.remove('show');
+                btn.innerHTML = '<span>Ver más servicios</span><svg id="toggleIcon" class="w-4 h-4 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>';
+            } else {
+                list.classList.add('show');
+                btn.innerHTML = '<span>Ver menos servicios</span><svg id="toggleIcon" class="w-4 h-4 transition-transform rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>';
+            }
+        }
+
+        // Play video function
+        function playVideo() {
+            const videoContainer = document.querySelector('.w-full.h-96.bg-gradient-to-br.from-red-100');
+            videoContainer.innerHTML = `
+                <div class="w-full h-full bg-black rounded-xl flex items-center justify-center">
+                    <div class="text-center text-white">
+                        <div class="w-16 h-16 bg-red-600 rounded-full flex items-center justify-center mx-auto mb-4 animate-pulse">
+                            <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M8 5v14l11-7z"/>
+                            </svg>
+                        </div>
+                        <p class="text-lg font-semibold mb-2">Reproduciendo Video</p>
+                        <p class="text-sm opacity-75">Primeros Auxilios - RCP Básico</p>
+                        <div class="mt-4 w-64 bg-gray-700 rounded-full h-2">
+                            <div class="bg-red-600 h-2 rounded-full animate-pulse" style="width: 25%"></div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Handle consultation form
+        function handleConsultation(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const nombre = formData.get('nombre');
+            const especialidad = formData.get('especialidad');
+            const urgencia = formData.get('urgencia');
+            
+            const form = event.target;
+            const originalHTML = form.innerHTML;
+            
+            form.innerHTML = `
+                <div class="text-center py-8">
+                    <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                        </svg>
+                    </div>
+                    <h4 class="text-2xl font-semibold text-gray-800 mb-4">¡Solicitud Enviada!</h4>
+                    <p class="text-gray-600 mb-2">Gracias ${nombre}, hemos recibido tu solicitud de consulta.</p>
+                    <p class="text-gray-600 mb-6">Un especialista en ${especialidad} se pondrá en contacto contigo pronto.</p>
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
+                        <p class="text-blue-800 font-medium">Tiempo estimado de respuesta:</p>
+                        <p class="text-blue-600">${urgencia === 'alta' ? 'Menos de 1 hora' : urgencia === 'media' ? '2-4 horas' : '24-48 horas'}</p>
+                    </div>
+                    <button onclick="resetConsultationForm(this)" class="bg-gradient-to-r from-green-600 to-blue-600 text-white px-6 py-3 rounded-full hover:from-green-700 hover:to-blue-700 transition-all">
+                        Nueva Consulta
+                    </button>
+                </div>
+            `;
+            
+            form.dataset.originalHTML = originalHTML;
+        }
+
+        function resetConsultationForm(button) {
+            const form = button.closest('form');
+            form.innerHTML = form.dataset.originalHTML;
+        }
+
+        // Active navigation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-green-600');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-green-600');
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9a24610d423e6dba',t:'MTc2Mzc3MjA2NS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</section>
+</html>

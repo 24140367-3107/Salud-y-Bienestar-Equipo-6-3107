@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EQUILIFE - Tu salud, nuestro compromiso</title>
+  <style>
+    .purchase-btn a {
+    color: inherit; 
+    text-decoration: none; 
+}  
+  .purchase-btn {
+    background-color: #7ccae9; 
+    color: white; 
+    padding: 10px 20px; 
+       border: none; 
+    border-radius: 5px; 
+    cursor: pointer; 
+    text-decoration: none; 
+}
+    :root{
+      --bg:#e6f7ff; /* azul claro */
+      --card:#ffffff;
+      --accent:#2aa6c4; /* verde-azulado */
+      --muted:#6b7b86;
+      --shadow: 0 6px 18px rgba(0,0,0,0.08);
+      --glass: rgba(255,255,255,0.6);
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; background:var(--bg); color:#08303a}
+    header{background:linear-gradient(0deg, rgba(255,255,255,0.45), rgba(255,255,255,0.35)); padding:18px 28px; display:flex; align-items:center; gap:18px; border-bottom:1px solid rgba(0,0,0,0.04)}
+    .brand{display:flex; align-items:center; gap:14px}
+    .brand img{width:64px; height:64px; object-fit:contain; border-radius:8px}
+    .brand h1{font-size:20px;margin:0; letter-spacing:1px}
+    .brand p{margin:0; font-size:13px; color:var(--muted)}
+
+    .search-cart{margin-left:auto; display:flex; gap:12px; align-items:center}
+    .search{background:var(--card); padding:8px 12px; border-radius:10px; box-shadow:var(--shadow); display:flex; gap:8px; align-items:center}
+    .search input{border:0; outline:none; background:transparent; width:220px}
+
+    .cart-btn{position:relative; background:var(--accent); color:white; padding:10px 14px; border-radius:10px; border:0; cursor:pointer; font-weight:600; box-shadow:var(--shadow)}
+    .cart-count{position:absolute; top:-8px; right:-8px; background:#ff5a5f; color:white; width:22px; height:22px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; box-shadow:0 4px 10px rgba(0,0,0,0.15)}
+
+    main{max-width:1140px; margin:28px auto; padding:0 16px}
+    .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(200px,1fr)); gap:18px}
+
+    .card{background:var(--card); border-radius:14px; padding:12px; text-align:center; box-shadow:var(--shadow); transition:transform .18s ease, box-shadow .18s ease; border:1px solid rgba(0,0,0,0.04)}
+    .card:hover{transform:translateY(-8px) scale(1.01); box-shadow:0 18px 40px rgba(0,0,0,0.12)}
+    .prod-img{height:120px; display:flex; align-items:center; justify-content:center; overflow:hidden; border-radius:10px; background:linear-gradient(180deg, rgba(42,166,196,0.06), rgba(42,166,196,0.02)); margin-bottom:10px}
+    .prod-img img{max-width:100%; max-height:100%}
+    .title{font-weight:700; font-size:14px; margin:6px 0}
+    .desc{font-size:12px; color:var(--muted); margin-bottom:10px}
+    .price{font-weight:700; color:var(--accent); margin-bottom:10px}
+    .actions{display:flex; gap:8px; justify-content:center}
+    .btn{padding:8px 10px; border-radius:8px; border:0; cursor:pointer}
+    .btn.add{background:var(--accent); color:white}
+    .btn.info{background:transparent; border:1px solid rgba(8,48,58,0.06); color:var(--muted)}
+
+    /* Floating cart modal */
+    .cart-modal{position:fixed; right:20px; bottom:20px; width:340px; max-height:70vh; overflow:auto; background:var(--card); border-radius:12px; box-shadow:0 24px 60px rgba(6,30,34,0.16); padding:14px; display:none}
+    .cart-modal.active{display:block}
+    .cart-modal h3{margin:0 0 8px 0}
+    .cart-item{display:flex; gap:10px; align-items:center; padding:8px 0; border-bottom:1px solid rgba(0,0,0,0.04)}
+    .cart-item img{width:52px; height:52px; object-fit:cover; border-radius:8px}
+    .cart-item .meta{flex:1}
+    .cart-item .meta small{color:var(--muted)}
+    .cart-total{display:flex; justify-content:space-between; align-items:center; margin-top:10px; font-weight:700}
+
+    footer{max-width:1140px; margin:22px auto; padding:12px 16px; color:var(--muted); font-size:14px}
+
+    /* responsive tweaks */
+    @media (max-width:520px){ .brand h1{font-size:16px} .search input{width:100px} }
+  </style>
+</head>
+<body>
+  <header>
+        <h1>EQUILIFE</h1>
+        <p>Tu salud, nuestro compromiso</p>
+      </div>
+    </div>
+
+    <div class="search-cart">
+      <div class="search" role="search">
+        <svg height="18" viewBox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><path fill="#6b7b86" d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0016 9.5 6.5 6.5 0 109.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79L20 21.49 21.49 20 15.5 14zM10 15a5 5 0 110-10 5 5 0 010 10z"/></svg>
+        <input id="q" placeholder="Buscar producto, p.ej. Paracetamol" />
+      </div>
+      <button class="cart-btn" id="openCart" title="Ver carrito">Carrito <span class="cart-count" id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px">
+      <div>
+        <h2 style="margin:0">Productos destacados</h2>
+        <small style="color:var(--muted)">Tienda tipo farmacia — fondos y fórmulas confiables</small>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center">
+        <button class="btn info" onclick="filterCategory('all')">Todos</button>
+        <button class="btn info" onclick="filterCategory('medicamentos')">Medicamentos</button>
+        <button class="btn info" onclick="filterCategory('cuidado')">Cuidado</button>
+      </div>
+    </section>
+
+    <div class="grid" id="products"></div>
+  </main>
+
+  <!-- cart modal -->
+  <div class="cart-modal" id="cartModal" aria-hidden="true">
+    <h3>Tu carrito</h3>
+    <div id="cartItems"></div>
+    <div class="cart-total">
+      <span>Total</span>
+      <span id="cartTotal">$0.00</span>
+    </div>
+    <div style="display:flex; gap:8px; margin-top:10px">
+      <button class="btn info" onclick="closeCart()">Seguir comprando</button>
+      <button class="btn add" onclick="checkout()">Pagar</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2025 <span id="year"></span> EQUILIFE — Salud sin límites. Dirección Plantel Azteca • Tel: (55) 5555-5555
+<button class="purchase-btn" id="purchase-btn">Ir a la <a href="index.html">Página principal</a></button>  
+</footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Product data (titles inspired in la captura). Using the uploaded grid screenshot as product image placeholder.
+    const placeholder = '/mnt/data/074c292d-298c-415a-9b1f-dafb9fc343e0.png';
+
+    const products = [
+      {id:1, title:'Paracetamol 500mg', price:45.00, category:'medicamentos', img:'paraceta.png'},
+      {id:2, title:'Ibuprofeno 400mg', price:56.00, category:'medicamentos', img:'ibuprofeno.png'},
+      {id:3, title:'Vitamina C 1000mg', price:120.00, category:'cuidado', img:'vitaminac.png'},
+      {id:4, title:'Omeprazol 20mg', price:89.00, category:'medicamentos', img:'omeprazol.png'},
+      {id:5, title:'Amoxicilina 500mg', price:110.00, category:'medicamentos', img:'amoxicilina.png'},
+      {id:6, title:'Loratadina 10mg', price:48.00, category:'medicamentos', img:'lora.jpg'},
+      {id:7, title:'Complejo B', price:95.00, category:'cuidado', img:'complejob.png'},
+      {id:8, title:'Calcio + Vitamina D', price:99.00, category:'cuidado', img:'calciovitad.png'},
+      {id:9, title:'Jarabe para la Tos', price:75.00, category:'cuidado', img:'jarabetos.png'},
+      {id:10, title:'Crema Hidratante', price:85.00, category:'cuidado', img:'cremah.png'},
+      {id:11, title:'Protector Solar SPF 50', price:150.00, category:'cuidado', img:'bloqueador.png'},
+      {id:12, title:'Termómetro Digital', price:220.00, category:'cuidado', img:'termo.png'},
+      {id:13, title:'Alcohol en Gel', price:65.00, category:'cuidado', img:'algel.png'},
+      {id:14, title:'Gotas Oculares', price:110.00, category:'medicamentos', img:'gotaso.png'},
+      {id:15, title:'Vendas Elásticas', price:55.00, category:'cuidado', img:'venda.png'},
+      {id:16, title:'Multivitamínicos', price:180.00, category:'cuidado', img:'vitaminas.jpg'},
+      {id:17, title:'Omega-3', price:200.00, category:'cuidado', img:'omega3.png'},
+      {id:18, title:'Probióticos', price:240.00, category:'cuidado', img:'probio.png'},
+      {id:19, title:'Óxido Nitroso', price:70.00, category:'cuidado', img:'oxin.png'},
+      {id:20, title:'Suero Oral', price:52.00, category:'cuidado', img:'suero.png'}
+    ];
+
+    // Render products
+    const grid = document.getElementById('products');
+    function render(list){
+      grid.innerHTML = '';
+      list.forEach(p => {
+        const card = document.createElement('div');
+        card.className = 'card';
+        card.innerHTML = `
+          <div class="prod-img"><img src="${p.img}" alt="${p.title}"></div>
+          <div class="title">${p.title}</div>
+          <div class="desc">${p.category === 'medicamentos' ? 'Medicamento' : 'Cuidado personal'}</div>
+          <div class="price">$ ${p.price.toFixed(2)}</div>
+          <div class="actions">
+            <button class="btn info" onclick="showDetails(${p.id})">Detalles</button>
+            <button class="btn add" onclick="addToCart(${p.id})">Agregar</button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    render(products);
+
+    // Simple search
+    document.getElementById('q').addEventListener('input', e => {
+      const q = e.target.value.toLowerCase();
+      const filtered = products.filter(p => p.title.toLowerCase().includes(q));
+      render(filtered);
+    });
+
+    // simple filtering
+    function filterCategory(cat){
+      if(cat === 'all') return render(products);
+      render(products.filter(p => p.category === cat));
+    }
+
+    // details popup (simple)
+    function showDetails(id){
+      const p = products.find(x => x.id===id);
+      alert(p.title + "\nPrecio: $"+p.price.toFixed(2)+"\n\n"+"Descripción: Producto ejemplo para la demo.");
+    }
+
+    // Cart logic
+    let cart = {};
+    const cartCountEl = document.getElementById('cartCount');
+    const cartModal = document.getElementById('cartModal');
+    const cartItemsEl = document.getElementById('cartItems');
+    const cartTotalEl = document.getElementById('cartTotal');
+
+    function updateCartUI(){
+      const items = Object.values(cart);
+      const totalQty = items.reduce((s,i)=>s+i.qty,0);
+      const total = items.reduce((s,i)=>s + i.qty * i.price,0);
+      cartCountEl.textContent = totalQty;
+      cartTotalEl.textContent = '$' + total.toFixed(2);
+      cartItemsEl.innerHTML = items.map(it => `
+        <div class="cart-item">
+          <img src="${it.img}" alt="${it.title}">
+          <div class="meta">
+            <div style="font-weight:700">${it.title}</div>
+            <small>$${it.price.toFixed(2)} x ${it.qty}</small>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:6px; align-items:flex-end">
+            <button class="btn info" onclick="changeQty(${it.id}, -1)">-</button>
+            <button class="btn info" onclick="changeQty(${it.id}, 1)">+</button>
+          </div>
+        </div>
+      `).join('') || '<div style="color:var(--muted); padding:8px">Tu carrito está vacío.</div>';
+    }
+
+    function addToCart(id){
+      const p = products.find(x=>x.id===id);
+      if(!cart[id]) cart[id] = {...p, qty:0};
+      cart[id].qty += 1;
+      updateCartUI();
+      openCart();
+    }
+
+    function changeQty(id, delta){
+      if(!cart[id]) return;
+      cart[id].qty += delta;
+      if(cart[id].qty <= 0) delete cart[id];
+      updateCartUI();
+    }
+
+    function openCart(){ cartModal.classList.add('active'); cartModal.setAttribute('aria-hidden','false'); }
+    function closeCart(){ cartModal.classList.remove('active'); cartModal.setAttribute('aria-hidden','true'); }
+    document.getElementById('openCart').addEventListener('click', ()=> cartModal.classList.toggle('active'));
+
+    function checkout(){
+      if(Object.keys(cart).length===0){ alert('Tu carrito está vacío.'); return; }
+      alert('Gracias por tu compra (demo). Total: ' + cartTotalEl.textContent);
+      cart = {}; updateCartUI(); closeCart();
+    }
+
+    // initialize
+    updateCartUI();  
+    </script>
+</body>
+</html>
